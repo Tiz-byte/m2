@@ -1,0 +1,1 @@
+*.o\n*.out\n*.map\n*.su\n.vscode/\n.idea/\n.DS_Store\nbuild/\nbin/\nobj/
